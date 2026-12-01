@@ -1,0 +1,25 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "mau-xe-o-to/xe",
+	"title": "Màu Xe Ô Tô",
+	"category": "media",
+	"icon": "car",
+	"description": "Bảng chọn màu xe kèm xoay 360 độ.",
+	"keywords": [ "màu xe", "360", "ô tô", "car", "color" ],
+	"textdomain": "vinhxd-car-colors-360",
+	"attributes": {
+		"carId": { "type": "number", "default": 0 },
+		"shape": { "type": "string", "default": "" },
+		"size": { "type": "number", "default": 0 },
+		"showLabel": { "type": "string", "default": "" },
+		"autoplay": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": { "margin": true, "padding": true }
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "mxot-viewer"
+}
